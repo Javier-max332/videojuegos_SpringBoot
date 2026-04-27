@@ -26,6 +26,11 @@
 
         <div class="container mt-5 vj-destacados">
             <div class="row">
+                <div class="col col-md-12 text-right mb-4">
+                    <a th:href="@{/videojuegos/crear}" class="btn btn-outline-success">Crear Videojuego</a>
+                </div>
+            </div>
+            <div class="row">
                 <div th:each="juego : ${videojuegos}" class="col-md-3 mb-3">
                     <div class="card">
                         <img th:src="${juego.imagenUrl}" class="card-img-top" alt="GTA">
