@@ -2,7 +2,9 @@
 package com.dosideas.videojuegos.repository;
 
 import com.dosideas.videojuegos.domain.Videojuego;
+import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
 
 /**
  *
@@ -10,4 +12,10 @@ import org.springframework.data.jpa.repository.JpaRepository;
  */
 public interface VideojuegoRepository extends JpaRepository <Videojuego, Integer> {
     
+    /**
+     * Retorna la lista de videojuegos ordenados por nombre
+     * @return 
+     */
+    @Query("Select v from Videojuego v order by v.nombre")
+    List<Videojuego> buscarTodos();
 }
