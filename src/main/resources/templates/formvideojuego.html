@@ -29,6 +29,7 @@
                 <div class="col-md-12">
                     <h1>Nuevo Videojuego</h1>
                     <form method="POST" th:action="@{/videojuegos/guardar}" th:object="${videojuego}">
+                        <input type="hidden" th:if="${videojuego.id != null}" th:field="*{id}" />
                         <div class="form-group">
                             <label for="nombre">Nombre</label>
                             <input type="text" class="form-control" th:field="*{nombre}" id="nombre" placeholder="Nombre del videojuego">

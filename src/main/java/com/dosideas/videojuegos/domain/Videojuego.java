@@ -1,5 +1,6 @@
 package com.dosideas.videojuegos.domain;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -17,6 +18,7 @@ public class Videojuego {
     private int id;    
     private String nombre;
     private String descripcion;
+    @Column(length = 1000)
     private String imagenUrl;
     @ManyToOne
     private Distribuidor distribuidor;

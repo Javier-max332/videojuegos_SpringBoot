@@ -53,7 +53,7 @@
 
                     <!-- Botones de acción -->
                     <div class="btn-group" role="group" aria-label="Botones de Acción">
-                        <a class="btn btn-primary" style="margin-right: 5px;">Editar</a>
+                        <a th:href="@{/videojuegos/editar(id=${videojuego.id})}" class="btn btn-primary" style="margin-right: 5px;">Editar</a>
                         <a th:href="@{/videojuegos/eliminar(id=${videojuego.id})}"
                             class="btn btn-danger" onclick="return confirm('¿Estas seguro?')">Eliminar</a>
                     </div>
